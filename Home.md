@@ -1,0 +1,1 @@
+Velkommen til vores SharkMath Projekt, udviklet af Viktor, Shady og Filip.
